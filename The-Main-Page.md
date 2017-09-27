@@ -5,8 +5,10 @@ The Main Page of the program contains several different buttons that aid in the 
 On the first time of opening, the main table in the bottom left corner [show picture with arrows] should be blank, as no matches have been created left.
 Otherwise, after matches have been created and save [see MakingMatchesPage].
 ## Passers box
-Once matches have been saved [see making matches], you will notice that the Main Display Table displays all the matches that have been made as well as checkboxes in the pass column. These checkboxes allow passing of students right from the application window.
-Once the 
+Once matches have been saved [see making matches], you will notice that the Main Display Table displays all the matches that have been made as well as check boxes in the pass column. These check boxes allow passing of students right from the application window [see passing students via the check boxes].
+
+Once the check box beside a student is checked, the name of the student will appear in the Passers Box as a button. 
+
 ## Status updater
  
 

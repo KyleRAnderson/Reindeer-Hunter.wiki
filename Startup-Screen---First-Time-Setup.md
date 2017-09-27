@@ -6,7 +6,7 @@ When you press this button, a file dialog will open prompting you for the comma-
 You can either
 1. Select a .csv file and open it OR
 2. Cancel the operation
-# 1
+## 1
 Once you select a .csv file and press the open button, assuming you have no duplicate students, or any other problems with the file [list the possible problems] the students should be imported and you should be taken to the Main Application Page [link to help for that].
-# 2
+## 2
 If you press the cancel button, the file dialog will close and everything will look the same as when you just started the program.
